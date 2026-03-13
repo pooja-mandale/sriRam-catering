@@ -32,10 +32,11 @@ const Navbar = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center">
           {/* Logo */}
-          <div className="flex-shrink-0 flex items-center gap-2">
-            <img src={logo} alt="Sriram Catering" className="h-12 w-auto" />
-            <span className={`text-xl font-serif font-bold ${scrolled ? 'text-charcoal' : 'text-white'}`}>
-              Sriram <span className="text-gold-500">Catering & Events</span>
+          <div className="flex-shrink-0 flex items-center gap-2 max-w-[75%] sm:max-w-none">
+            <img src={logo} alt="Sriram Catering" className="h-8 md:h-12 w-auto flex-shrink-0" />
+            <span className={`text-md sm:text-lg md:text-xl font-serif font-bold truncate leading-tight ${scrolled ? 'text-charcoal' : 'text-white'}`}>
+              Sriram <span className="text-gold-500 hidden sm:inline">Catering & Events</span>
+              <span className="text-gold-500 sm:hidden"> Catering</span>
             </span>
           </div>
 

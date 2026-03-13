@@ -50,10 +50,24 @@ const Gallery = () => {
           ))}
         </div>
         
-        <div className="mt-12 text-center">
-          <button className="px-8 py-3 bg-charcoal text-white rounded-xl font-bold hover:bg-gold-600 hover:text-white transition-all shadow-xl">
-            View More on Instagram
-          </button>
+        <div className="mt-16 text-center">
+          <motion.a 
+            whileHover={{ scale: 1.05 }}
+            whileTap={{ scale: 0.95 }}
+            href="https://www.instagram.com/sriramcatering" // Replace with actual link
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-3 px-10 py-4 bg-white text-charcoal border-2 border-gray-100 rounded-2xl font-bold shadow-xl hover:shadow-2xl transition-all group"
+          >
+            <div className="w-8 h-8 rounded-lg bg-gradient-to-tr from-[#f9ce34] via-[#ee2a7b] to-[#6228d7] flex items-center justify-center text-white shadow-lg group-hover:rotate-12 transition-transform">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" className="w-5 h-5">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </div>
+            <span>Follow Us on Instagram</span>
+          </motion.a>
         </div>
       </div>
     </section>

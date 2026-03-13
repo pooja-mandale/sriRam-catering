@@ -5,13 +5,13 @@ import heroImg from '../assets/new1.jpg';
 
 const Hero = () => {
   return (
-    <section className="relative h-screen min-h-[700px] w-full flex items-center justify-center overflow-hidden">
-      {/* Background Image with Enhanced Overlay */}
+    <section className="relative h-screen min-h-[600px] w-full flex items-center justify-center overflow-hidden">
+      {/* Background Image with Simple Overlay */}
       <div 
-        className="absolute inset-0 bg-cover bg-center bg-no-repeat transition-transform duration-[10s] hover:scale-105"
+        className="absolute inset-0 bg-cover bg-center bg-no-repeat"
         style={{ backgroundImage: `url(${heroImg})` }}
       >
-        <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/40 to-black/70" />
+        <div className="absolute inset-0 bg-black/40" />
       </div>
 
       {/* Content */}
