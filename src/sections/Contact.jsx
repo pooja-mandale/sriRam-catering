@@ -12,7 +12,7 @@ const Contact = () => {
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    const whatsappMessage = `Hello Sriram Catering! I'd like to make an inquiry:%0A%0A*Name:* ${formData.name}%0A*Phone:* ${formData.phone}%0A*Event Type:* ${formData.eventType}%0A*Message:* ${formData.message}`;
+    const whatsappMessage = `Hello sriRam Catering! I'd like to make an inquiry:%0A%0A*Name:* ${formData.name}%0A*Phone:* ${formData.phone}%0A*Event Type:* ${formData.eventType}%0A*Message:* ${formData.message}`;
     window.open(`https://wa.me/919912624819?text=${whatsappMessage}`, '_blank');
   };
 
@@ -53,7 +53,7 @@ const Contact = () => {
                 </div>
                 <div>
                   <h4 className="font-bold text-charcoal mb-1">Location</h4>
-                  <p className="text-gray-600">Kanithiroad, Beside Babu Textiles,<br />Gajuwaka, Visakhapatnam-26</p>
+                  <p className="text-gray-600">kanithiroad, beside babu textiles,<br />gajuwaka, Visakhapatnam-26</p>
                 </div>
               </div>
 

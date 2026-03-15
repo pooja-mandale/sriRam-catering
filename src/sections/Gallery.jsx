@@ -54,7 +54,7 @@ const Gallery = () => {
           <motion.a 
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
-            href="https://www.instagram.com/sriramcatering" // Replace with actual link
+            href="https://www.instagram.com/sriram_catering_vlog?igsh=Mm90NzRzZWdiYWs0" 
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-3 px-10 py-4 bg-white text-charcoal border-2 border-gray-100 rounded-2xl font-bold shadow-xl hover:shadow-2xl transition-all group"

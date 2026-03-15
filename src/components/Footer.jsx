@@ -10,16 +10,16 @@ const Footer = () => {
           {/* Brand Column */}
           <div className="space-y-6">
             <div className="flex items-center gap-2">
-              <img src={logo} alt="Sriram Catering" className="h-12 w-auto" />
+              <img src={logo} alt="sriRam Catering" className="h-12 w-auto" />
               <span className="text-2xl font-serif font-bold">
-                Sriram <span className="text-gold-500">Catering & Events</span>
+                sriRam <span className="text-gold-500">Catering & Events</span>
               </span>
             </div>
             <p className="text-gray-400 max-w-xs">
               Exceptional catering services for Weddings, Birthdays, and Half Saree events. We provide customized Veg & Non-Veg menus for all occasions.
             </p>
             <div className="flex items-center gap-4">
-              <a href="#" className="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center hover:bg-gold-500 hover:border-gold-500 transition-all">
+              <a href="https://www.instagram.com/sriram_catering_vlog?igsh=Mm90NzRzZWdiYWs0" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center hover:bg-gold-500 hover:border-gold-500 transition-all">
                 <Instagram size={18} />
               </a>
               <a href="#" className="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center hover:bg-gold-500 hover:border-gold-500 transition-all">
@@ -61,7 +61,7 @@ const Footer = () => {
             <ul className="space-y-6">
               <li className="flex items-start gap-3">
                 <MapPin className="text-gold-500 shrink-0" size={20} />
-                <span className="text-gray-400">Kanithiroad, Beside Babu Textiles, Gajuwaka, Visakhapatnam-26</span>
+                <span className="text-gray-400">kanithiroad, beside babu textiles, gajuwaka, Visakhapatnam-26</span>
               </li>
               <li className="flex items-center gap-3">
                 <Phone className="text-gold-500 shrink-0" size={20} />
@@ -76,7 +76,7 @@ const Footer = () => {
         </div>
 
         <div className="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-gray-500">
-          <p>© {new Date().getFullYear()} Sriram Catering & Events. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} sriRam Catering & Events. All rights reserved.</p>
           <p className="mt-2 md:mt-0 text-gray-500 italic">
             Developed & Designed by <span className="text-gold-500 font-bold">Pooja Mandale</span>
           </p>

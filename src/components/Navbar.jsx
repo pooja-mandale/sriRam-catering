@@ -33,9 +33,9 @@ const Navbar = () => {
         <div className="flex justify-between items-center">
           {/* Logo */}
           <div className="flex-shrink-0 flex items-center gap-2 max-w-[75%] sm:max-w-none">
-            <img src={logo} alt="Sriram Catering" className="h-8 md:h-12 w-auto flex-shrink-0" />
+            <img src={logo} alt="sriRam Catering" className="h-8 md:h-12 w-auto flex-shrink-0" />
             <span className={`text-md sm:text-lg md:text-xl font-serif font-bold truncate leading-tight ${scrolled ? 'text-charcoal' : 'text-white'}`}>
-              Sriram <span className="text-gold-500 hidden sm:inline">Catering & Events</span>
+              sriRam <span className="text-gold-500 hidden sm:inline">Catering & Events</span>
               <span className="text-gold-500 sm:hidden"> Catering</span>
             </span>
           </div>
@@ -54,7 +54,7 @@ const Navbar = () => {
               </a>
             ))}
             <div className="flex items-center space-x-4">
-              <a href="#" className="p-2 rounded-full hover:bg-gold-500/10 transition-colors">
+              <a href="https://www.instagram.com/sriram_catering_vlog?igsh=Mm90NzRzZWdiYWs0" target="_blank" rel="noopener noreferrer" className="p-2 rounded-full hover:bg-gold-500/10 transition-colors">
                 <Instagram size={20} className={scrolled ? 'text-charcoal' : 'text-white'} />
               </a>
               <a

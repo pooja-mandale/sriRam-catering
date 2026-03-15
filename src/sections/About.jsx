@@ -36,13 +36,13 @@ const About = () => {
             <div className="space-y-4">
               <span className="text-gold-600 font-bold tracking-widest uppercase text-sm block">Our Story</span>
               <h2 className="text-4xl md:text-5xl font-serif font-bold text-charcoal leading-tight">
-                Sriram Catering & Events: <br />
+                sriRam Catering & Events: <br />
                 <span className="text-gold-500 italic">Excellence</span> on Every Plate
               </h2>
             </div>
 
             <p className="text-gray-600 text-lg leading-relaxed">
-              Serving Visakhapatnam with pride, Sriram Catering & Events is dedicated to making your special moments truly unforgettable. From traditional <b>Half Saree events</b> and <b>Grand Weddings</b> to <b>Birthday parties</b> and <b>Catering contracts</b>, we provide specialized Veg & Non-Veg customized menus for every occasion.
+              Serving Visakhapatnam with pride, sriRam Catering & Events is dedicated to making your special moments truly unforgettable. From traditional <b>Half Saree events</b> and <b>Grand Weddings</b> to <b>Birthday parties</b> and <b>Catering contracts</b>, we provide specialized Veg & Non-Veg customized menus for every occasion.
             </p>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-8 py-4">
@@ -72,7 +72,7 @@ const About = () => {
                 WhatsApp
               </a>
               <a 
-                href="https://instagram.com/sriramcatering" 
+                href="https://www.instagram.com/sriram_catering_vlog?igsh=Mm90NzRzZWdiYWs0" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="flex-1 flex items-center justify-center gap-3 bg-gradient-to-tr from-[#f9ce34] via-[#ee2a7b] to-[#6228d7] text-white px-8 py-4 rounded-2xl font-bold hover:brightness-110 transition-all shadow-lg active:scale-95 group"

@@ -28,7 +28,7 @@ const Hero = () => {
             </div>
           
           <h1 className="text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-serif font-bold text-white mb-6 leading-tight">
-            Sriram <br />
+            sriRam <br />
             <span className="text-gold-500">Catering & Events</span>
           </h1>
           

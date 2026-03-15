@@ -2,6 +2,7 @@ import React from 'react';
 import { Toaster } from 'react-hot-toast';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
+import WhatsAppButton from './components/WhatsAppButton';
 import Hero from './sections/Hero';
 import About from './sections/About';
 import Services from './sections/Services';
@@ -19,6 +20,7 @@ function App() {
       <Gallery />
       <Contact />
       <Footer />
+      <WhatsAppButton />
     </div>
   );
 }
